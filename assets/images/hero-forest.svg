@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" fill="none" aria-hidden="true">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#15261B"/>
+      <stop offset="100%" stop-color="#233D2C"/>
+    </linearGradient>
+    <linearGradient id="ridge1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2D4C38"/>
+      <stop offset="100%" stop-color="#1B3022"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="600" fill="url(#sky)"/>
+  <!-- Topographic contour lines -->
+  <g stroke="#4A6B53" stroke-opacity="0.28" stroke-width="1.5">
+    <path d="M0 140 Q 280 90 560 150 T 1200 120"/>
+    <path d="M0 185 Q 310 135 610 195 T 1200 165"/>
+    <path d="M0 230 Q 340 180 650 235 T 1200 210"/>
+    <path d="M0 275 Q 360 225 690 275 T 1200 255"/>
+  </g>
+  <!-- Distant Sierra ridge -->
+  <path d="M0 430 L160 330 L310 385 L490 275 L670 360 L840 295 L1030 370 L1200 310 L1200 600 L0 600 Z" fill="url(#ridge1)"/>
+  <!-- Foreground forest silhouette -->
+  <path d="M0 490 L90 420 L180 465 L280 395 L380 470 L510 410 L620 475 L760 405 L880 465 L1010 415 L1120 460 L1200 425 L1200 600 L0 600 Z" fill="#132218"/>
+  <!-- Stylized conifers -->
+  <g fill="#101D14">
+    <path d="M140 520 L165 440 L190 520 Z"/>
+    <path d="M148 485 L165 415 L182 485 Z"/>
+    <path d="M320 530 L350 430 L380 530 Z"/>
+    <path d="M330 485 L350 398 L370 485 Z"/>
+    <path d="M890 525 L920 425 L950 525 Z"/>
+    <path d="M900 480 L920 395 L940 480 Z"/>
+    <path d="M1040 535 L1068 445 L1096 535 Z"/>
+  </g>
+  <!-- Warm sun / prescribed fire horizon glow -->
+  <circle cx="940" cy="170" r="64" fill="#C26D2D" fill-opacity="0.18"/>
+  <circle cx="940" cy="170" r="36" fill="#C26D2D" fill-opacity="0.32"/>
+</svg>

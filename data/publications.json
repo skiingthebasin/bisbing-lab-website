@@ -1,0 +1,260 @@
+{
+  "regions": [
+    {
+      "id": "Sierra Nevada",
+      "label": "Sierra Nevada"
+    },
+    {
+      "id": "Coastal California",
+      "label": "Coastal California"
+    },
+    {
+      "id": "Basin & Range and Western US",
+      "label": "Basin & Range and Western US"
+    },
+    {
+      "id": "Northern Rockies",
+      "label": "Northern Rockies"
+    },
+    {
+      "id": "Southeast Alaska",
+      "label": "Southeast Alaska"
+    }
+  ],
+  "publications": [
+    {
+      "year": 2026,
+      "date": "Aug 2026",
+      "authors": "Nagelson, York, Kral, Phelan, Quirmbach, & Bisbing",
+      "title": "Treatments mediate wildfire impacts to old-growth giant sequoia",
+      "journal": "Forest Ecology and Management",
+      "topic": "Silviculture & Fire",
+      "region": "Sierra Nevada",
+      "regionLabel": "Sierra Nevada, CA"
+    },
+    {
+      "year": 2025,
+      "date": "Dec 2025",
+      "authors": "Galland, Faske, Osuna-Mascar\u00f3, Bisbing, & Parchman",
+      "title": "Geography and Environment Shape Spatial Genetic Variation and Predict Climate Maladaptation Across Isolated and Disjunct Populations of Pinus muricata",
+      "journal": "Molecular Ecology",
+      "topic": "Local Adaptation",
+      "region": "Coastal California",
+      "regionLabel": "California Coast"
+    },
+    {
+      "year": 2025,
+      "date": "Nov 2025",
+      "authors": "Bisbing, Nagelson, Cox, & Phelan",
+      "title": "Post-mortem silviculture meets fuel reduction objective in drought-impacted southern Sierra Nevada forests",
+      "journal": "Forest Ecology and Management",
+      "topic": "Disturbance & Drought",
+      "region": "Sierra Nevada",
+      "regionLabel": "Southern Sierra Nevada, CA"
+    },
+    {
+      "year": 2025,
+      "date": "Nov 2025",
+      "authors": "Hankins et al.",
+      "title": "Indigenous stewardship rights and opportunities to recenter Indigenous fire",
+      "journal": "Fire Ecology",
+      "topic": "Silviculture & Fire",
+      "region": "Sierra Nevada",
+      "regionLabel": "California & Western US"
+    },
+    {
+      "year": 2025,
+      "date": "Feb 2025",
+      "authors": "Weeks, Nagelson, Bisbing, & Safford",
+      "title": "Burn to Save, or Save to Burn? Management May Be Key to Conservation of an Iconic Old-Growth Stand in California, USA",
+      "journal": "Fire",
+      "topic": "Silviculture & Fire",
+      "region": "Sierra Nevada",
+      "regionLabel": "Sierra Nevada, CA"
+    },
+    {
+      "year": 2025,
+      "date": "Feb 2025",
+      "authors": "Hankin, Barrios-Masias, Urza, & Bisbing",
+      "title": "Lethal combination for seedlings: extreme heat drives mortality of drought-exposed high-elevation pine seedlings",
+      "journal": "Annals of Botany",
+      "topic": "Regeneration & Physiology",
+      "region": "Basin & Range and Western US",
+      "regionLabel": "Great Basin & Sierra"
+    },
+    {
+      "year": 2025,
+      "date": "Jan 2025",
+      "authors": "Nagelson, York, Shoemaker, Foster, Stephens, & Bisbing",
+      "title": "Repeated fuel treatments fall short of fire-adapted regeneration objectives in a Sierra Nevada mixed conifer forest, USA",
+      "journal": "Ecological Applications",
+      "topic": "Silviculture & Fire",
+      "region": "Sierra Nevada",
+      "regionLabel": "Sierra Nevada, CA"
+    },
+    {
+      "year": 2024,
+      "date": "May 2024",
+      "authors": "North et al.",
+      "title": "Strategic fire zones are essential to wildfire risk reduction in the Western United States",
+      "journal": "Fire Ecology",
+      "topic": "Silviculture & Fire",
+      "region": "Basin & Range and Western US",
+      "regionLabel": "Western United States"
+    },
+    {
+      "year": 2024,
+      "date": "Apr 2024",
+      "authors": "Ren, Hanan, D'Odorico, Tague, Schimel, & Homyak",
+      "title": "Dryland Watersheds in Flux: How Nitrogen Deposition and Changing Precipitation Regimes Shape Nitrogen Export",
+      "journal": "Earth's Future",
+      "topic": "Watershed & Climate",
+      "region": "Sierra Nevada",
+      "regionLabel": "Dryland & Sierra Watersheds"
+    },
+    {
+      "year": 2023,
+      "date": "Sep 2023",
+      "authors": "Hankin, Leger, & Bisbing",
+      "title": "Reforestation of high elevation pines: Direct seeding success depends on seed source and sowing environment",
+      "journal": "Ecological Applications",
+      "topic": "Regeneration & Physiology",
+      "region": "Basin & Range and Western US",
+      "regionLabel": "Great Basin & Sierra"
+    },
+    {
+      "year": 2023,
+      "date": "Jul 2023",
+      "authors": "Brodie, Knapp, Latimer, Safford, Vossmer, & Bisbing",
+      "title": "The century-long shadow of fire exclusion: Historical data reveal early and lasting effects of fire regime change on contemporary forest composition",
+      "journal": "Forest Ecology and Management",
+      "topic": "Silviculture & Fire",
+      "region": "Sierra Nevada",
+      "regionLabel": "Sierra Nevada, CA"
+    },
+    {
+      "year": 2023,
+      "date": "May 2023",
+      "authors": "Bisbing, Urza, York, Hankin, & Putz",
+      "title": "Persistent, viable seedbank buffers serotinous bishop pine over a broad fire return interval",
+      "journal": "Fire Ecology",
+      "topic": "Regeneration & Physiology",
+      "region": "Coastal California",
+      "regionLabel": "California Coast"
+    },
+    {
+      "year": 2022,
+      "date": "Jul 2022",
+      "authors": "Agne, Fontaine, Enright, Bisbing, & Harvey",
+      "title": "Demographic processes underpinning post-fire resilience in California closed-cone pine forests: the importance of fire interval, stand structure, and climate",
+      "journal": "Plant Ecology",
+      "topic": "Silviculture & Fire",
+      "region": "Coastal California",
+      "regionLabel": "California Coast"
+    },
+    {
+      "year": 2022,
+      "date": "Jan 2022",
+      "authors": "Bisbing, Buma, Naald, & Bidlack",
+      "title": "Single-tree salvage logging as a response to Alaska yellow-cedar climate-induced mortality maintains ecological integrity with limited economic returns",
+      "journal": "Forest Ecology and Management",
+      "topic": "Disturbance & Drought",
+      "region": "Southeast Alaska",
+      "regionLabel": "Southeast Alaska"
+    },
+    {
+      "year": 2021,
+      "date": "2021",
+      "authors": "Putz, Bisbing, et al.",
+      "title": "Basin and Range Pinus ponderosa trait variation across isolated mountain ranges",
+      "journal": "Journal of Biogeography / Ecology",
+      "topic": "Local Adaptation",
+      "region": "Basin & Range and Western US",
+      "regionLabel": "Great Basin, NV"
+    },
+    {
+      "year": 2021,
+      "date": "2021",
+      "authors": "Hankin & Bisbing",
+      "title": "High-elevation pine snowpack regeneration niche and climate sensitivity",
+      "journal": "Forest Ecology and Management",
+      "topic": "Regeneration & Physiology",
+      "region": "Basin & Range and Western US",
+      "regionLabel": "Great Basin & Sierra"
+    },
+    {
+      "year": 2021,
+      "date": "2021",
+      "authors": "Bidlack, Bisbing, et al.",
+      "title": "Climate-induced change in the Northeast Pacific coastal temperate rainforest",
+      "journal": "BioScience",
+      "topic": "Disturbance & Drought",
+      "region": "Southeast Alaska",
+      "regionLabel": "Southeast Alaska & Pacific NW"
+    },
+    {
+      "year": 2019,
+      "date": "2019",
+      "authors": "Buma, Bisbing, et al.",
+      "title": "Temperate rainforest freeze, fire dynamics, and 100-year post-disturbance succession",
+      "journal": "Ecology",
+      "topic": "Disturbance & Drought",
+      "region": "Southeast Alaska",
+      "regionLabel": "Southeast Alaska"
+    },
+    {
+      "year": 2018,
+      "date": "2018",
+      "authors": "Bisbing & D'Amore",
+      "title": "Nitrogen dynamics across coastal temperate rainforest peatland-to-forest gradients in southeast Alaska",
+      "journal": "Ecosystems",
+      "topic": "Watershed & Climate",
+      "region": "Southeast Alaska",
+      "regionLabel": "Southeast Alaska"
+    },
+    {
+      "year": 2017,
+      "date": "2017",
+      "authors": "Brousil, M. & Bisbing, S.",
+      "title": "Influence of fire history on coast redwood regeneration and stand structure",
+      "journal": "Proceedings of the Coast Redwood Science Symposium (PSW-GTR-258)",
+      "topic": "Silviculture & Fire",
+      "region": "Coastal California",
+      "regionLabel": "California Coast"
+    },
+    {
+      "year": 2017,
+      "date": "2017",
+      "authors": "Petr\u00e1\u0161ov\u00e1-\u0160ib\u00edkov\u00e1, Bisbing, et al.",
+      "title": "Danube floodplain forests in Slovakia: community dynamics along hydrological gradients",
+      "journal": "Forest Ecology and Management",
+      "topic": "Watershed & Climate",
+      "region": "Central Europe",
+      "regionLabel": "Central Europe (Slovakia)"
+    },
+    {
+      "year": 2010,
+      "date": "2010",
+      "authors": "Bisbing, Alaback, & DeLuca",
+      "title": "Carbon storage and stand structure in old-growth western larch forests of the Inland Northwest",
+      "journal": "Canadian Journal of Forest Research",
+      "topic": "Silviculture & Fire",
+      "region": "Northern Rockies",
+      "regionLabel": "Inland Northwest, USA"
+    }
+  ],
+  "datasets": [
+    {
+      "title": "Sierra Nevada Adaptive Management Experiment (AMEX)",
+      "repository": "AMEX / UNR",
+      "description": "Long-term permanent plot measurements tracking fuels, overstory survival, and seedling recruitment across experimental silvicultural treatments in California and Nevada.",
+      "url": "https://www.adaptive-forest-management-experiment.com/"
+    },
+    {
+      "title": "Whittell Forest & Wildlife Area Long-Term Monitoring",
+      "repository": "University of Nevada, Reno",
+      "description": "Baseline forest inventory, microclimate, and post-disturbance regeneration records across 2,650 acres in Washoe Valley, Nevada.",
+      "url": "https://www.unr.edu/whittell"
+    }
+  ]
+}

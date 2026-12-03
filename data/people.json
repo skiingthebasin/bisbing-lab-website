@@ -1,0 +1,99 @@
+{
+  "pi": {
+    "name": "Sarah Bisbing, PhD",
+    "role": "Associate Professor of Forest Ecosystem Science · Director, Whittell Forest & Wildlife Area",
+    "affiliation": "Department of Natural Resources & Environmental Science · University of Nevada, Reno",
+    "bio": "Sarah joined UNR in Fall 2017 after four years as an Assistant Professor at Cal Poly – SLO. She has a B.S. and M.S. in Forestry from the University of Montana and a PhD in Ecology from Colorado State University. Sarah's work focuses on assessing forest persistence potential and then doing something to improve the outcomes! She is baby tree and common garden obsessed and doesn't mind swinging the ole hoedad to get some baby trees in the ground. Sarah’s teaching emphasizes field-based learning, and she is always up for a trip to a Sierra Nevada forest. In the Spring of 2020, Sarah was named the Director of the Whittell Forest and Wildlife Area where she is responsible for the leadership, programs, and administration of the Forest, a 2,650-acre area located on the western edge of Washoe Valley. When not teaching and researching, you can find her exploring the natural world with her kiddo, mountain biking or climbing with the lab mascot, Dawkins the Dog, or working way too late at night to save these climate-impacted western forests.",
+    "whittellNewsUrl": "https://www.unr.edu/nevada-today/news/2020/bisbing-whittell-forest-director",
+    "email": "sbisbing@unr.edu",
+    "office": "Little Valley Research Station · Lab: FA 308",
+    "links": [
+      { "label": "UNR Profile", "url": "https://www.unr.edu/nres/people/bisbing-sarah" },
+      { "label": "AMEX Project", "url": "https://www.adaptive-forest-management-experiment.com/" }
+    ],
+    "initials": "SB",
+    "headshot": "assets/images/people/sarah-headshot.webp",
+    "actionPhoto": "assets/images/people/sarah-action.webp"
+  },
+  "gradStudents": [],
+  "staff": [
+    {
+      "name": "Hunter Noble",
+      "role": "Manager, Whittell Forest & Wildlife Area",
+      "focus": "Hunter is a forester interested in how forest management practices can be used to replicate historic disturbance regimes and create system resilience and adaptation in the face of climate change, while also meeting the diverse needs of stakeholders and society. His master’s thesis focused on the use of prescribed burning in young stands and the relationship of age to crown damage and mortality. Hunter has worked with individuals from a variety of fields at the private, state, and federal level, emphasizing that a multi-disciplinary approach is necessary to tackle the issues that western forests face today. He holds a bachelor’s and master’s degree in forestry from UC Berkeley, where he was advised by Dr. Rob York and Dr. Scott Stephens. He is the Forest Manager for the University of Nevada, Reno school forest, the Whittell Forest and Wildlife Area.",
+      "initials": "HN",
+      "headshot": "assets/images/people/hunter-headshot.webp",
+      "actionPhoto": "assets/images/people/hunter-action.webp"
+    },
+    {
+      "name": "Conor Phelan",
+      "role": "Senior Analyst",
+      "focus": "Conor is a geospatial specialist with a background in conservation and natural resource GIS. He received his master's in resource conservation from the University of Montana. In the past, Conor has provided GIS and data analytics support for a wide variety of stakeholders and agencies including the Human Dimensions Lab at the University of Montana's W.A. Franke College of Forestry & Conservation, Wildlife Conservation Society, Gallatin Valley Land Trust, Lincoln Institute of Land Policy, North Fork Analytics, Wilderness Watch, and others. Outside of the lab Conor is an avid backcountry skier, trail runner, and hunter.",
+      "initials": "CP",
+      "headshot": "assets/images/people/conor-headshot.webp",
+      "actionPhoto": "assets/images/people/conor-action.webp"
+    },
+    {
+      "name": "Bryant Nagelson",
+      "role": "Research Associate",
+      "focus": "Bryant studies ecosystem- and tree-level responses to disturbance. He completed an MS in the Bisbing Lab in 2021 and now provides research and technical support for AMEX and other studies. For his master’s work, Bryant analyzed long-term trends in natural tree regeneration in response to climatic patterns and repeated fuels treatments with Dr. Bisbing and Dr. Rob York. On the side, Bryant assists with fire effects monitoring and weather forecasting for prescribed fire organizations in the northern Sierra Nevada.",
+      "initials": "BN",
+      "headshot": "assets/images/people/bryant-headshot.webp",
+      "actionPhoto": "assets/images/people/bryant-action.webp"
+    },
+    {
+      "name": "Kevin Charpentier",
+      "role": "Operations Coordinator",
+      "focus": "Kevin graduated from the University of Nevada, Reno with a B.S. in Forest Ecology and Management. A local Nevadan, Kevin began his career in the mining and construction industry before finding his passions lay elsewhere. At UNR, Kevin balanced a busy academic schedule with work as a field technician in multiple ecological research labs before moving to his current position with the AMEX project. As an outdoor enthusiast and nature lover, Kevin enjoys working and spending his time out in the elements.",
+      "initials": "KC",
+      "headshot": "assets/images/people/kevin-headshot.webp",
+      "actionPhoto": "assets/images/people/kevin-action.webp"
+    },
+    {
+      "name": "Tamar Zeevi",
+      "role": "Research Fellow",
+      "focus": "Originally from Jerusalem, Tamar came to forest ecology research after spending years working in and studying agricultural systems worldwide. She earned her BA in Sustainable Agriculture from Sterling College, VT, following her studies at Deep Springs College, CA. In the lab, she began as a forestry crew lead before transitioning to her current position as research fellow on the AMEX provenance trial. When not wrangling baby tree data, you'll find Tamar exploring trails with her foxy dog, Ruger.",
+      "initials": "TZ",
+      "headshot": "assets/images/people/tamar-headshot.webp",
+      "actionPhoto": "assets/images/people/tamar-action.webp"
+    }
+  ],
+  "leadCritter": {
+    "name": "Dawkins",
+    "role": "Lab Mascot",
+    "focus": "Dawkins the Dog is an active participant in all field studies and takes his responsibilities as poison oak vector, fitness trainer, and lover of all things very seriously. He adores his students and is up for any and all adventures. He serves as Dr. B’s sidekick in field labs and is her best excuse for outdoor adventures. Dawkins loves baby trees, Rancho Marino Reserve, and being chased. He also prefers cool weather and forested ecosystems, just like his momma.",
+    "initials": "DW",
+    "headshot": "assets/images/people/dawkins-headshot.webp",
+    "actionPhoto": "assets/images/people/dawkins-action.webp"
+  },
+  "critters": [
+    {
+      "name": "Sula",
+      "role": "Lab Lab",
+      "focus": "Sula joined the lab in 2018 under the mentorship of Dawkins. Sula is known for her unbridled enthusiasm regarding just about everything in life, particularly fetch or anything to do with swimming. Sula often accompanied Lacey in the field to provide constructive criticism regarding her experimental design. In her free time Sula can be found running trails, snuggling on a couch, or chasing a ball.",
+      "initials": "SU",
+      "headshot": "assets/images/people/sula-headshot.webp",
+      "actionPhoto": "assets/images/people/sula-action.webp"
+    },
+    {
+      "name": "Ruger",
+      "role": "Small Mammal Specialist",
+      "focus": "Ruger was invited to join the lab in 2024, when baby trees appeared to be under attack from mountain pocket gophers. As a rodent specialist, he serves as senior adviser to Dawkins and Sula on matters pertaining to gnawers—from mice to voles. Known for his unhealthy work-life balance, on his days off you'll see him investigating the whereabouts of ground squirrels and expanding his horizons beyond the order Rodentia by chasing rabbits.",
+      "initials": "RG",
+      "headshot": "assets/images/people/ruger-headshot.webp",
+      "actionPhoto": "assets/images/people/ruger-action.webp"
+    }
+  ],
+  "alumni": {
+    "unr": [
+      { "group": "Graduate Students", "names": ["Michelle Deslauriers, M.S. (2026)", "Halina North, M.S. (2024)", "Lacey Hankin, PhD (2021)", "Bryant Nagelson, M.S. (2021)", "Tessa Putz, M.S. (2020)", "Matthew Terzes (2019)"] },
+      { "group": "Postdoctoral Scholars", "names": ["Lauren Cox (2022)", "Kellen Nelson (2020)", "Alexandra Urza (2018)"] },
+      { "group": "Research Associates", "names": ["Matthew Campbell (2021)", "Alexis Graves (2019–2022)"] },
+      { "group": "Undergraduate Research Technicians", "names": ["Lindsey Stone (2018–2019)", "Coralee Ditman (2017–2018)"] }
+    ],
+    "calPoly": [
+      { "group": "Graduate Students", "names": ["Matthew Brousil, M.S. (2016)", "Tori Norville, M.S. (2017)", "Emily O'Dean, M.S. (2017)", "Marissa Vossmer, M.S. (2017)"] },
+      { "group": "Undergraduate Research Technicians", "names": ["Katherine Benedict (2015–2017)", "Adrian Driver (2016–2017)", "Kevin Hurt (2014–2016)", "Devon Jackson (2015–2017)", "Danny McQuillan (2013–2014)", "Jake Miller (2016–2017)", "Alicia Streetman (2016–2017)", "Colin Wong (2015–2017)"] }
+    ]
+  }
+}
