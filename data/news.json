@@ -5,42 +5,55 @@
       "outlet": "KUNR Public Radio",
       "title": "Prescribed burns cut giant sequoia deaths in half",
       "summary": "Collaboration with forest managers at Mountain Home Demonstration State Forest.",
-      "image": "assets/images/news/news-kunr-sequoia.webp"
+      "image": "assets/images/news/news-kunr-sequoia.webp",
+      "url": "https://www.kunr.org/local-stories/2026-08-31/prescribed-burns-giant-sequoia-wildfire-deaths-west"
     },
     {
       "date": "Aug 2026",
       "outlet": "MyNews4",
       "title": "Prescribed burns key to giant sequoia survival",
       "summary": "Fuel reduction efficacy for protecting ancient groves.",
-      "image": "assets/images/news/news-mynews4-burn.webp"
+      "image": "assets/images/news/news-mynews4-burn.webp",
+      "url": "https://mynews4.com/news/local/prescribed-burns-fuel-reduction-key-to-giant-sequoia-survival-rates-unr-researchers-find"
     },
     {
       "date": "Aug 2026",
       "outlet": "Nevada Today",
       "title": "Giant sequoia research featured in Nevada Today",
       "summary": "Work led by Bryant Nagelson on active forest management reducing wildfire risk to large giant sequoias.",
-      "image": "assets/images/news/news-nevada-today.webp"
+      "image": "assets/images/news/news-nevada-today.webp",
+      "url": "https://www.unr.edu/nevada-today/news/2026/giant-sequoia-research"
     },
     {
       "date": "Apr 2026",
       "outlet": "CNPS Presentation",
       "title": "Dr. Sarah Bisbing presents on 'Assisted Gene Flow'",
       "summary": "California Native Plant Society presentation.",
-      "image": "assets/images/news/news-cnps-talk.webp"
+      "image": "assets/images/news/news-cnps-talk.webp",
+      "url": "https://www.youtube.com/watch?si=7S43OuyOrIuCuYI1&t=2392&v=_FlPEbdTDkY&feature=youtu.be"
     },
     {
       "date": "Dec 2025",
       "outlet": "Cal Fire TV",
       "title": "AMEX on Cal Fire TV",
       "summary": "Ongoing research at Jackson Demonstration State Forest.",
-      "image": "assets/images/news/news-calfire-amex.webp"
+      "image": "assets/images/news/news-calfire-amex.webp",
+      "url": "https://www.youtube.com/watch?v=ILmMKkdxYbA"
     },
     {
       "date": "Sep 2023",
       "outlet": "Sagebrushers Podcast",
       "title": "Dr. Sarah Bisbing on the Sagebrushers Podcast",
       "summary": "Discussing forest persistence, climate adaptation, and UNR lab research.",
-      "image": "assets/images/news/news-sagebrushers.webp"
+      "image": "assets/images/news/news-sagebrushers.webp",
+      "url": "https://www.unr.edu/nevada-today/news/2023/sagebrushers-s2-ep11-bisbing"
+    },
+    {
+      "date": "Oct 2019",
+      "outlet": "KNPR State of Nevada",
+      "title": "Returning fire to the landscape",
+      "summary": "Dr. Sarah Bisbing on the importance of returning prescribed fire to western forests.",
+      "url": "https://knpr.org/show/knprs-state-of-nevada/2019-10-24/returning-fire-to-the-landscape"
     }
   ]
 }

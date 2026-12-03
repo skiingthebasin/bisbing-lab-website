@@ -936,6 +936,7 @@ a:hover {
   position: absolute;
   inset: 0;
   background: linear-gradient(180deg, rgba(16, 28, 20, 0.35) 0%, rgba(16, 28, 20, 0.82) 100%);
+  transition: opacity 0.35s ease;
   z-index: 1;
 }
 
@@ -960,6 +961,7 @@ a:hover {
   border: 2px solid rgba(247, 245, 240, 0.9);
   margin-bottom: 0.65rem;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  transition: opacity 0.35s ease, filter 0.35s ease, transform 0.35s ease;
 }
 
 .person-avatar-wrap img {
@@ -1010,7 +1012,19 @@ a:hover {
 .person-card:hover .person-action-bg,
 .person-card:focus-within .person-action-bg {
   transform: scale(1.03);
-  opacity: 0.65;
+  opacity: 1;
+}
+
+.person-card:hover .person-banner::after,
+.person-card:focus-within .person-banner::after {
+  opacity: 0.28;
+}
+
+.person-card:hover .person-avatar-wrap,
+.person-card:focus-within .person-avatar-wrap {
+  opacity: 0.45;
+  filter: grayscale(65%);
+  transform: scale(0.95);
 }
 
 @media (max-width: 780px) {

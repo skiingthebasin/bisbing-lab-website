@@ -47,7 +47,6 @@ async function renderHome() {
     if (newsGrid) {
       const { news } = await loadJson("data/news.json");
       newsGrid.innerHTML = news
-        .slice(0, 6)
         .map(
           (n) => `
           <article class="card news-card">
@@ -56,7 +55,7 @@ async function renderHome() {
             </div>
             <div class="news-body">
               <span class="card-tag amber">${escapeHtml(n.date)} · ${escapeHtml(n.outlet)}</span>
-              <h3>${escapeHtml(n.title)}</h3>
+              <h3>${n.url ? `<a href="${escapeHtml(n.url)}" target="_blank" rel="noopener">${escapeHtml(n.title)}</a>` : escapeHtml(n.title)}</h3>
               <p>${escapeHtml(n.summary)}</p>
             </div>
           </article>`
